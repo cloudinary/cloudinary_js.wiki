@@ -1,1 +1,2 @@
-Welcome to the Seahawks Nest! The home Page for The 'Redford Seahawks Youth Sports
+                ** Welcome to the Seahawks Nest!**
+ The Home Page for The 'Redford Seahawks Y.S. Football & Cheerleading
